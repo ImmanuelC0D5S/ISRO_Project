@@ -1,0 +1,31 @@
+# ==========================================
+# 🛰️ LISS-IV Cloud Removal Requirements
+# ==========================================
+
+# --- Deep Learning & AI ---
+torch>=2.0.0          # Core PyTorch library for Neural Networks
+torchvision>=0.15.0   # Computer vision tools for PyTorch
+diffusers>=0.21.0     # HuggingFace library for Diffusion Models (Optional)
+
+# --- Geospatial Data Processing ---
+rasterio>=1.3.8       # Reading and writing satellite GeoTIFF files
+gdal>=3.4.1           # Core geospatial library for coordinate alignment
+geopandas>=0.13.2     # Managing geospatial metadata and polygons
+earthpy>=0.9.4        # Useful for plotting spatial data and masking
+
+# --- Image Processing & Arrays ---
+numpy>=1.24.3         # Number/Matrix crunching
+opencv-python>=4.8.0  # Image processing (resizing, masking)
+scikit-image>=0.21.0  # Image metrics (SSIM, PSNR)
+albumentations>=1.3.1 # Fast image augmentation for training data
+
+# --- Web UI & Deployment ---
+fastapi>=0.103.1      # Backend API framework
+uvicorn>=0.23.2       # Server to run FastAPI
+streamlit>=1.27.0     # Frontend UI for the web dashboard
+python-multipart>=0.0.6 # Required for uploading files in FastAPI
+
+# --- Utilities & Visualization ---
+matplotlib>=3.7.2     # Plotting graphs and images
+tqdm>=4.66.1          # Progress bars for training loops
+jupyter>=1.0.0        # Jupyter Notebook environment for experiments
